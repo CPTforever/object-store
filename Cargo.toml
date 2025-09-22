@@ -24,6 +24,7 @@ efs = { git = "https://github.com/dbittman/efs", features = [
 ], branch = "twizzler-2025-04" }
 lru = "*"
 lwext4-rs = { path = "../../../ports/lwext4-rs" }
+famfs-rs = { path = "../../../ports/famfs-rs" }
 
 [target.'cfg(target_os = "twizzler")'.dependencies]
 twizzler-abi = { path = "../../../lib/twizzler-abi" }

@@ -6,6 +6,7 @@
 //mod wrapped_extent;
 
 mod ext4;
+mod famfs;
 pub use ext4::Ext4Store;
 pub mod paged_object_store;
 
